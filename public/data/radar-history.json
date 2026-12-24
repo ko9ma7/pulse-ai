@@ -1,1060 +1,11 @@
 {
   "schemaVersion": 2,
   "trackingStartedAt": "2026-09-09T03:00:00.000Z",
-  "updatedAt": "2026-12-23T22:52:48.845Z",
+  "updatedAt": "2026-12-24T05:58:24.329Z",
   "cadenceHours": 6,
   "intradayRetentionDays": 30,
   "dailyRetentionDays": 730,
   "snapshots": [
-    {
-      "at": "2026-11-23T23:50:16.919Z",
-      "summary": {
-        "repositories": 60,
-        "qualifiedRepositories": 27,
-        "averageSignal": 66,
-        "star24h": 1037,
-        "star7d": 7659,
-        "fastest24hRepo": "nightly-labs/openbot"
-      },
-      "categories": {
-        "Agent": {
-          "repositories": 43,
-          "totalStars": 142524,
-          "star24h": 676,
-          "star7d": 4777,
-          "star30d": 26094,
-          "star90d": 54134,
-          "star365d": 127973,
-          "averageSignal": 64,
-          "averageAcceleration": 2.39,
-          "leader": "nightly-labs/openbot"
-        },
-        "MCP": {
-          "repositories": 30,
-          "totalStars": 81227,
-          "star24h": 392,
-          "star7d": 4066,
-          "star30d": 17410,
-          "star90d": 34046,
-          "star365d": 69229,
-          "averageSignal": 68,
-          "averageAcceleration": 4.96,
-          "leader": "FrigadeHQ/yogurt"
-        },
-        "Coding": {
-          "repositories": 14,
-          "totalStars": 36854,
-          "star24h": 106,
-          "star7d": 1017,
-          "star30d": 4925,
-          "star90d": 16259,
-          "star365d": 36744,
-          "averageSignal": 66,
-          "averageAcceleration": 3.94,
-          "leader": "cloveric/tarobird"
-        },
-        "LLM": {
-          "repositories": 27,
-          "totalStars": 80931,
-          "star24h": 257,
-          "star7d": 1647,
-          "star30d": 4948,
-          "star90d": 16906,
-          "star365d": 66333,
-          "averageSignal": 65,
-          "averageAcceleration": 4.13,
-          "leader": "trustgraph-ai/trustgraph"
-        },
-        "Local AI": {
-          "repositories": 19,
-          "totalStars": 75389,
-          "star24h": 589,
-          "star7d": 3128,
-          "star30d": 14191,
-          "star90d": 27099,
-          "star365d": 62538,
-          "averageSignal": 68,
-          "averageAcceleration": 4.8,
-          "leader": "nightly-labs/openbot"
-        },
-        "RAG": {
-          "repositories": 10,
-          "totalStars": 25325,
-          "star24h": 84,
-          "star7d": 657,
-          "star30d": 1607,
-          "star90d": 4142,
-          "star365d": 19640,
-          "averageSignal": 63,
-          "averageAcceleration": 2.43,
-          "leader": "trustgraph-ai/trustgraph"
-        },
-        "Computer Use": {
-          "repositories": 1,
-          "totalStars": 171,
-          "star24h": 0,
-          "star7d": 54,
-          "star30d": 171,
-          "star90d": 171,
-          "star365d": 171,
-          "averageSignal": 72,
-          "averageAcceleration": 0.76,
-          "leader": "kilolonion/agent-vscreen"
-        },
-        "AI Image": {
-          "repositories": 1,
-          "totalStars": 822,
-          "star24h": 4,
-          "star7d": 53,
-          "star30d": 114,
-          "star90d": 284,
-          "star365d": 821,
-          "averageSignal": 73,
-          "averageAcceleration": 3.22,
-          "leader": "tetherto/qvac"
-        },
-        "AI Video": {
-          "repositories": 1,
-          "totalStars": 822,
-          "star24h": 4,
-          "star7d": 53,
-          "star30d": 114,
-          "star90d": 284,
-          "star365d": 821,
-          "averageSignal": 73,
-          "averageAcceleration": 3.22,
-          "leader": "tetherto/qvac"
-        }
-      },
-      "repositories": [
-        {
-          "fullName": "cloveric/tarobird",
-          "stars": 201,
-          "star24h": 11,
-          "star7d": 201,
-          "star30d": 201,
-          "star90d": 201,
-          "star365d": 201,
-          "signal": 100,
-          "acceleration": 41.2,
-          "categories": [
-            "Coding",
-            "Agent",
-            "MCP"
-          ]
-        },
-        {
-          "fullName": "sous-labs/songe",
-          "stars": 300,
-          "star24h": 86,
-          "star7d": 300,
-          "star30d": 300,
-          "star90d": 300,
-          "star365d": 300,
-          "signal": 97,
-          "acceleration": 61,
-          "categories": [
-            "Local AI",
-            "LLM"
-          ]
-        },
-        {
-          "fullName": "emreocell/Praxi-Bot",
-          "stars": 23,
-          "star24h": 5,
-          "star7d": 23,
-          "star30d": 23,
-          "star90d": 23,
-          "star365d": 23,
-          "signal": 96,
-          "acceleration": 5.6,
-          "categories": [
-            "Local AI",
-            "Agent",
-            "MCP",
-            "LLM"
-          ]
-        },
-        {
-          "fullName": "HerRei/local-upscale",
-          "stars": 226,
-          "star24h": 32,
-          "star7d": 125,
-          "star30d": 217,
-          "star90d": 226,
-          "star365d": 226,
-          "signal": 93,
-          "acceleration": 3.9394,
-          "categories": [
-            "Local AI"
-          ]
-        },
-        {
-          "fullName": "bex-co/bex",
-          "stars": 958,
-          "star24h": 21,
-          "star7d": 380,
-          "star30d": 385,
-          "star90d": 542,
-          "star365d": 559,
-          "signal": 85,
-          "acceleration": 64.1667,
-          "categories": [
-            "MCP"
-          ]
-        },
-        {
-          "fullName": "FrigadeHQ/yogurt",
-          "stars": 3085,
-          "star24h": 80,
-          "star7d": 1169,
-          "star30d": 3085,
-          "star90d": 3085,
-          "star365d": 3085,
-          "signal": 83,
-          "acceleration": 0.6111,
-          "categories": [
-            "MCP"
-          ]
-        },
-        {
-          "fullName": "nightly-labs/openbot",
-          "stars": 10120,
-          "star24h": 308,
-          "star7d": 1782,
-          "star30d": 9241,
-          "star90d": 10110,
-          "star365d": 10120,
-          "signal": 82,
-          "acceleration": 1.0843,
-          "categories": [
-            "Agent",
-            "Local AI"
-          ]
-        },
-        {
-          "fullName": "Dodaios/Dodaios",
-          "stars": 455,
-          "star24h": 2,
-          "star7d": 69,
-          "star30d": 207,
-          "star90d": 424,
-          "star365d": 454,
-          "signal": 75,
-          "acceleration": 1.9474,
-          "categories": [
-            "Agent",
-            "MCP",
-            "Coding"
-          ]
-        },
-        {
-          "fullName": "tetherto/qvac",
-          "stars": 822,
-          "star24h": 4,
-          "star7d": 53,
-          "star30d": 114,
-          "star90d": 284,
-          "star365d": 821,
-          "signal": 73,
-          "acceleration": 3.2222,
-          "categories": [
-            "AI Image",
-            "AI Video",
-            "LLM",
-            "Local AI",
-            "RAG"
-          ]
-        },
-        {
-          "fullName": "ShenSeanChen/waku-agent",
-          "stars": 2259,
-          "star24h": 16,
-          "star7d": 78,
-          "star30d": 179,
-          "star90d": 718,
-          "star365d": 2258,
-          "signal": 73,
-          "acceleration": 2.075,
-          "categories": [
-            "Coding",
-            "Agent",
-            "LLM"
-          ]
-        },
-        {
-          "fullName": "anomalyco/browse",
-          "stars": 1023,
-          "star24h": 22,
-          "star7d": 257,
-          "star30d": 1022,
-          "star90d": 1022,
-          "star365d": 1022,
-          "signal": 72,
-          "acceleration": 0.7729,
-          "categories": [
-            "Agent",
-            "MCP"
-          ]
-        },
-        {
-          "fullName": "trustgraph-ai/trustgraph",
-          "stars": 3256,
-          "star24h": 41,
-          "star7d": 329,
-          "star30d": 429,
-          "star90d": 660,
-          "star365d": 2523,
-          "signal": 72,
-          "acceleration": 10.1212,
-          "categories": [
-            "RAG",
-            "Agent",
-            "MCP",
-            "LLM"
-          ]
-        },
-        {
-          "fullName": "kilolonion/agent-vscreen",
-          "stars": 171,
-          "star24h": 0,
-          "star7d": 54,
-          "star30d": 171,
-          "star90d": 171,
-          "star365d": 171,
-          "signal": 72,
-          "acceleration": 0.7564,
-          "categories": [
-            "Computer Use",
-            "Agent",
-            "MCP",
-            "LLM"
-          ]
-        },
-        {
-          "fullName": "chrisryugj/kordoc",
-          "stars": 3114,
-          "star24h": 3,
-          "star7d": 101,
-          "star30d": 400,
-          "star90d": 1380,
-          "star365d": 3114,
-          "signal": 70,
-          "acceleration": 1.5588,
-          "categories": [
-            "RAG",
-            "MCP",
-            "LLM"
-          ]
-        },
-        {
-          "fullName": "awslabs/cli-agent-orchestrator",
-          "stars": 1651,
-          "star24h": 13,
-          "star7d": 87,
-          "star30d": 187,
-          "star90d": 533,
-          "star365d": 1561,
-          "signal": 70,
-          "acceleration": 2.4211,
-          "categories": [
-            "MCP",
-            "Coding",
-            "Agent"
-          ]
-        },
-        {
-          "fullName": "nodelike/sikemux",
-          "stars": 46,
-          "star24h": 3,
-          "star7d": 14,
-          "star30d": 33,
-          "star90d": 43,
-          "star365d": 46,
-          "signal": 69,
-          "acceleration": 0.9048,
-          "categories": [
-            "MCP",
-            "Agent"
-          ]
-        },
-        {
-          "fullName": "ClickHouse/loom",
-          "stars": 197,
-          "star24h": 7,
-          "star7d": 58,
-          "star30d": 195,
-          "star90d": 197,
-          "star365d": 197,
-          "signal": 69,
-          "acceleration": 0.4437,
-          "categories": [
-            "RAG",
-            "Agent",
-            "MCP"
-          ]
-        },
-        {
-          "fullName": "omnigent-ai/omnigent",
-          "stars": 11509,
-          "star24h": 17,
-          "star7d": 122,
-          "star30d": 516,
-          "star90d": 2322,
-          "star365d": 11509,
-          "signal": 69,
-          "acceleration": 1.2451,
-          "categories": [
-            "Coding",
-            "Agent",
-            "LLM"
-          ]
-        },
-        {
-          "fullName": "inclusionAI/AReno",
-          "stars": 406,
-          "star24h": 2,
-          "star7d": 19,
-          "star30d": 34,
-          "star90d": 106,
-          "star365d": 406,
-          "signal": 69,
-          "acceleration": 3,
-          "categories": [
-            "LLM",
-            "Agent"
-          ]
-        },
-        {
-          "fullName": "Javis603/token-monitor",
-          "stars": 3831,
-          "star24h": 24,
-          "star7d": 123,
-          "star30d": 528,
-          "star90d": 2164,
-          "star365d": 3831,
-          "signal": 69,
-          "acceleration": 1.0756,
-          "categories": [
-            "Local AI",
-            "Agent",
-            "LLM"
-          ]
-        },
-        {
-          "fullName": "JiangNanGenius/floe-agent",
-          "stars": 476,
-          "star24h": 8,
-          "star7d": 19,
-          "star30d": 152,
-          "star90d": 475,
-          "star365d": 475,
-          "signal": 69,
-          "acceleration": 2.4,
-          "categories": [
-            "Local AI",
-            "Agent",
-            "LLM"
-          ]
-        },
-        {
-          "fullName": "CopilotKit/OpenBot",
-          "stars": 13310,
-          "star24h": 110,
-          "star7d": 692,
-          "star30d": 6294,
-          "star90d": 10445,
-          "star365d": 13310,
-          "signal": 68,
-          "acceleration": 0.3351,
-          "categories": [
-            "Agent",
-            "MCP"
-          ]
-        },
-        {
-          "fullName": "vmikhailov/code-explorer",
-          "stars": 25,
-          "star24h": 0,
-          "star7d": 6,
-          "star30d": 11,
-          "star90d": 23,
-          "star365d": 25,
-          "signal": 68,
-          "acceleration": 1.8333,
-          "categories": [
-            "MCP"
-          ]
-        },
-        {
-          "fullName": "islandmed/SculptForge",
-          "stars": 770,
-          "star24h": 7,
-          "star7d": 50,
-          "star30d": 768,
-          "star90d": 770,
-          "star365d": 770,
-          "signal": 65,
-          "acceleration": 0.7639,
-          "categories": [
-            "MCP"
-          ]
-        },
-        {
-          "fullName": "OpenWhispr/openwhispr",
-          "stars": 12114,
-          "star24h": 84,
-          "star7d": 408,
-          "star30d": 2227,
-          "star90d": 6443,
-          "star365d": 11722,
-          "signal": 65,
-          "acceleration": 0.7258,
-          "categories": [
-            "Local AI"
-          ]
-        },
-        {
-          "fullName": "Vigil-SOC/vigil",
-          "stars": 462,
-          "star24h": 2,
-          "star7d": 20,
-          "star30d": 60,
-          "star90d": 202,
-          "star365d": 461,
-          "signal": 65,
-          "acceleration": 1.4706,
-          "categories": [
-            "Local AI",
-            "Agent",
-            "MCP",
-            "LLM"
-          ]
-        },
-        {
-          "fullName": "gufo-org/gufo",
-          "stars": 1259,
-          "star24h": 5,
-          "star7d": 62,
-          "star30d": 353,
-          "star90d": 1258,
-          "star365d": 1258,
-          "signal": 65,
-          "acceleration": 0.8272,
-          "categories": [
-            "Coding",
-            "LLM"
-          ]
-        },
-        {
-          "fullName": "macro-inc/macro",
-          "stars": 6452,
-          "star24h": 8,
-          "star7d": 104,
-          "star30d": 1574,
-          "star90d": 2489,
-          "star365d": 6452,
-          "signal": 64,
-          "acceleration": 0.7956,
-          "categories": [
-            "MCP",
-            "Agent"
-          ]
-        },
-        {
-          "fullName": "HilbertraumAI/HilbertRaum",
-          "stars": 158,
-          "star24h": 1,
-          "star7d": 8,
-          "star30d": 12,
-          "star90d": 94,
-          "star365d": 157,
-          "signal": 64,
-          "acceleration": 2.1667,
-          "categories": [
-            "RAG",
-            "LLM"
-          ]
-        },
-        {
-          "fullName": "aipoch/open-science",
-          "stars": 5571,
-          "star24h": 6,
-          "star7d": 33,
-          "star30d": 243,
-          "star90d": 3277,
-          "star365d": 5570,
-          "signal": 64,
-          "acceleration": 0.95,
-          "categories": [
-            "Local AI",
-            "Agent",
-            "MCP"
-          ]
-        },
-        {
-          "fullName": "omnirush-ai/omnirush-gui",
-          "stars": 5098,
-          "star24h": 9,
-          "star7d": 84,
-          "star30d": 1473,
-          "star90d": 5098,
-          "star365d": 5098,
-          "signal": 63,
-          "acceleration": 0.6357,
-          "categories": [
-            "Coding",
-            "Agent"
-          ]
-        },
-        {
-          "fullName": "callstack/agent-device",
-          "stars": 5492,
-          "star24h": 12,
-          "star7d": 78,
-          "star30d": 373,
-          "star90d": 1312,
-          "star365d": 5492,
-          "signal": 63,
-          "acceleration": 0.7411,
-          "categories": [
-            "Coding",
-            "Agent",
-            "MCP"
-          ]
-        },
-        {
-          "fullName": "yc-software/qm",
-          "stars": 15772,
-          "star24h": 10,
-          "star7d": 56,
-          "star30d": 284,
-          "star90d": 1706,
-          "star365d": 15772,
-          "signal": 62,
-          "acceleration": 0.8592,
-          "categories": [
-            "Agent"
-          ]
-        },
-        {
-          "fullName": "browseros-ai/BrowserOS",
-          "stars": 14462,
-          "star24h": 10,
-          "star7d": 100,
-          "star30d": 420,
-          "star90d": 1264,
-          "star365d": 7051,
-          "signal": 62,
-          "acceleration": 1.1667,
-          "categories": [
-            "MCP",
-            "Agent",
-            "LLM",
-            "Local AI"
-          ]
-        },
-        {
-          "fullName": "keyorixhq/keyorix",
-          "stars": 54,
-          "star24h": 0,
-          "star7d": 6,
-          "star30d": 9,
-          "star90d": 54,
-          "star365d": 54,
-          "signal": 59,
-          "acceleration": 1.8333,
-          "categories": [
-            "MCP"
-          ]
-        },
-        {
-          "fullName": "osaurus-ai/osaurus",
-          "stars": 8203,
-          "star24h": 0,
-          "star7d": 45,
-          "star30d": 162,
-          "star90d": 609,
-          "star365d": 6707,
-          "signal": 59,
-          "acceleration": 1.4706,
-          "categories": [
-            "Local AI",
-            "Agent",
-            "MCP",
-            "LLM"
-          ]
-        },
-        {
-          "fullName": "Agent-Field/agentfield",
-          "stars": 2667,
-          "star24h": 1,
-          "star7d": 13,
-          "star30d": 52,
-          "star90d": 161,
-          "star365d": 2664,
-          "signal": 59,
-          "acceleration": 1.6364,
-          "categories": [
-            "RAG",
-            "Agent",
-            "LLM"
-          ]
-        },
-        {
-          "fullName": "shuxiachai/academic-commercialization-agent",
-          "stars": 819,
-          "star24h": 0,
-          "star7d": 6,
-          "star30d": 55,
-          "star90d": 600,
-          "star365d": 819,
-          "signal": 58,
-          "acceleration": 1.2222,
-          "categories": [
-            "Agent",
-            "LLM"
-          ]
-        },
-        {
-          "fullName": "openwong2kim/wmux",
-          "stars": 462,
-          "star24h": 3,
-          "star7d": 8,
-          "star30d": 32,
-          "star90d": 118,
-          "star365d": 461,
-          "signal": 58,
-          "acceleration": 1.3,
-          "categories": [
-            "Agent",
-            "MCP"
-          ]
-        },
-        {
-          "fullName": "apoapostolov/hermes-agent-awesome-plugins",
-          "stars": 57,
-          "star24h": 1,
-          "star7d": 4,
-          "star30d": 21,
-          "star90d": 57,
-          "star365d": 57,
-          "signal": 58,
-          "acceleration": 1.2857,
-          "categories": [
-            "Agent",
-            "LLM"
-          ]
-        },
-        {
-          "fullName": "acryldev/acryl",
-          "stars": 279,
-          "star24h": 0,
-          "star7d": 11,
-          "star30d": 62,
-          "star90d": 277,
-          "star365d": 278,
-          "signal": 58,
-          "acceleration": 0.7619,
-          "categories": [
-            "Coding",
-            "Agent"
-          ]
-        },
-        {
-          "fullName": "flisk-sh/flisk",
-          "stars": 57,
-          "star24h": 2,
-          "star7d": 7,
-          "star30d": 32,
-          "star90d": 57,
-          "star365d": 57,
-          "signal": 58,
-          "acceleration": 0.6,
-          "categories": [
-            "Coding",
-            "Local AI",
-            "Agent",
-            "MCP"
-          ]
-        },
-        {
-          "fullName": "awslabs/aidlc-workflows",
-          "stars": 6221,
-          "star24h": 11,
-          "star7d": 108,
-          "star30d": 745,
-          "star90d": 2096,
-          "star365d": 6208,
-          "signal": 58,
-          "acceleration": 0.8188,
-          "categories": [
-            "Agent",
-            "Coding"
-          ]
-        },
-        {
-          "fullName": "autonomous-ai/openharness",
-          "stars": 1530,
-          "star24h": 2,
-          "star7d": 25,
-          "star30d": 176,
-          "star90d": 1503,
-          "star365d": 1530,
-          "signal": 58,
-          "acceleration": 0.625,
-          "categories": [
-            "Coding",
-            "Agent",
-            "MCP"
-          ]
-        },
-        {
-          "fullName": "vitali87/code-graph-rag",
-          "stars": 5405,
-          "star24h": 9,
-          "star7d": 38,
-          "star30d": 139,
-          "star90d": 631,
-          "star365d": 4004,
-          "signal": 58,
-          "acceleration": 1.2286,
-          "categories": [
-            "RAG",
-            "MCP",
-            "LLM"
-          ]
-        },
-        {
-          "fullName": "rootSunc/CNEquity",
-          "stars": 1079,
-          "star24h": 3,
-          "star7d": 30,
-          "star30d": 233,
-          "star90d": 924,
-          "star365d": 1078,
-          "signal": 57,
-          "acceleration": 0.5072,
-          "categories": [
-            "Agent",
-            "MCP"
-          ]
-        },
-        {
-          "fullName": "TensorBlock/awesome-mcp-servers",
-          "stars": 1130,
-          "star24h": 6,
-          "star7d": 39,
-          "star30d": 185,
-          "star90d": 313,
-          "star365d": 668,
-          "signal": 57,
-          "acceleration": 1,
-          "categories": [
-            "MCP"
-          ]
-        },
-        {
-          "fullName": "NightMean/OlliteRT",
-          "stars": 649,
-          "star24h": 0,
-          "star7d": 15,
-          "star30d": 74,
-          "star90d": 492,
-          "star365d": 648,
-          "signal": 57,
-          "acceleration": 1.3333,
-          "categories": [
-            "Local AI",
-            "LLM"
-          ]
-        },
-        {
-          "fullName": "tevfik/gleann",
-          "stars": 47,
-          "star24h": 0,
-          "star7d": 4,
-          "star30d": 6,
-          "star90d": 13,
-          "star365d": 47,
-          "signal": 57,
-          "acceleration": 1.5,
-          "categories": [
-            "RAG",
-            "Agent",
-            "Local AI"
-          ]
-        },
-        {
-          "fullName": "BlockRunAI/ClawRouter",
-          "stars": 6670,
-          "star24h": 0,
-          "star7d": 9,
-          "star30d": 52,
-          "star90d": 152,
-          "star365d": 6670,
-          "signal": 57,
-          "acceleration": 1.1667,
-          "categories": [
-            "Local AI",
-            "Agent",
-            "LLM"
-          ]
-        },
-        {
-          "fullName": "TNT-Likely/PanWatch",
-          "stars": 2563,
-          "star24h": 4,
-          "star7d": 42,
-          "star30d": 360,
-          "star90d": 1770,
-          "star365d": 2563,
-          "signal": 56,
-          "acceleration": 0.5,
-          "categories": [
-            "MCP",
-            "Agent",
-            "LLM"
-          ]
-        },
-        {
-          "fullName": "LearningCircuit/local-deep-research",
-          "stars": 9639,
-          "star24h": 18,
-          "star7d": 52,
-          "star30d": 259,
-          "star90d": 718,
-          "star365d": 6093,
-          "signal": 56,
-          "acceleration": 1.1875,
-          "categories": [
-            "Local AI",
-            "LLM",
-            "RAG"
-          ]
-        },
-        {
-          "fullName": "marcusquinn/aidevops",
-          "stars": 471,
-          "star24h": 1,
-          "star7d": 15,
-          "star30d": 49,
-          "star90d": 88,
-          "star365d": 468,
-          "signal": 55,
-          "acceleration": 1.0526,
-          "categories": [
-            "Coding",
-            "Agent"
-          ]
-        },
-        {
-          "fullName": "metalbear-co/mirrord",
-          "stars": 5427,
-          "star24h": 0,
-          "star7d": 17,
-          "star30d": 52,
-          "star90d": 164,
-          "star365d": 768,
-          "signal": 55,
-          "acceleration": 1.5714,
-          "categories": [
-            "Agent"
-          ]
-        },
-        {
-          "fullName": "siddsachar/row-bot",
-          "stars": 1695,
-          "star24h": 0,
-          "star7d": 6,
-          "star30d": 60,
-          "star90d": 269,
-          "star365d": 1695,
-          "signal": 54,
-          "acceleration": 0.9167,
-          "categories": [
-            "Local AI",
-            "Agent",
-            "LLM"
-          ]
-        },
-        {
-          "fullName": "bjcoombs/ai-native-toolkit",
-          "stars": 34,
-          "star24h": 0,
-          "star7d": 2,
-          "star30d": 2,
-          "star90d": 5,
-          "star365d": 34,
-          "signal": 54,
-          "acceleration": 1.4,
-          "categories": [
-            "LLM",
-            "Agent"
-          ]
-        },
-        {
-          "fullName": "open-mercato/open-mercato",
-          "stars": 1958,
-          "star24h": 2,
-          "star7d": 18,
-          "star30d": 82,
-          "star90d": 284,
-          "star365d": 1825,
-          "signal": 54,
-          "acceleration": 0.7419,
-          "categories": [
-            "Agent"
-          ]
-        },
-        {
-          "fullName": "fstamatelopoulos/cerefox",
-          "stars": 20,
-          "star24h": 0,
-          "star7d": 1,
-          "star30d": 1,
-          "star90d": 4,
-          "star365d": 20,
-          "signal": 54,
-          "acceleration": 1.2,
-          "categories": [
-            "RAG",
-            "Agent",
-            "MCP"
-          ]
-        },
-        {
-          "fullName": "Antoine-Thomas/UH-Universal-Harness",
-          "stars": 22,
-          "star24h": 0,
-          "star7d": 4,
-          "star30d": 21,
-          "star90d": 21,
-          "star365d": 21,
-          "signal": 54,
-          "acceleration": 0.4091,
-          "categories": [
-            "Local AI",
-            "Agent",
-            "LLM"
-          ]
-        },
-        {
-          "fullName": "Rolandjg/fableflight",
-          "stars": 372,
-          "star24h": 5,
-          "star7d": 70,
-          "star30d": 372,
-          "star90d": 372,
-          "star365d": 372,
-          "signal": 54,
-          "acceleration": 0.2443,
-          "categories": [
-            "Coding"
-          ]
-        }
-      ]
-    },
     {
       "at": "2026-11-24T09:49:57.792Z",
       "summary": {
@@ -63311,6 +62262,1066 @@
           "categories": [
             "Agent",
             "MCP"
+          ]
+        }
+      ]
+    },
+    {
+      "at": "2026-12-24T05:58:24.329Z",
+      "summary": {
+        "repositories": 60,
+        "qualifiedRepositories": 27,
+        "averageSignal": 68,
+        "star24h": 1167,
+        "star7d": 11703,
+        "fastest24hRepo": "fastrepl/anarlog"
+      },
+      "categories": {
+        "Agent": {
+          "repositories": 38,
+          "totalStars": 175702,
+          "star24h": 550,
+          "star7d": 6054,
+          "star30d": 29571,
+          "star90d": 80466,
+          "star365d": 166165,
+          "averageSignal": 69,
+          "averageAcceleration": 2.8,
+          "leader": "openbot-hub/openbot"
+        },
+        "MCP": {
+          "repositories": 30,
+          "totalStars": 115016,
+          "star24h": 802,
+          "star7d": 6778,
+          "star30d": 22229,
+          "star90d": 46157,
+          "star365d": 95014,
+          "averageSignal": 69,
+          "averageAcceleration": 4.15,
+          "leader": "fastrepl/anarlog"
+        },
+        "Coding": {
+          "repositories": 20,
+          "totalStars": 91206,
+          "star24h": 362,
+          "star7d": 2560,
+          "star30d": 20479,
+          "star90d": 41571,
+          "star365d": 89752,
+          "averageSignal": 63,
+          "averageAcceleration": 0.99,
+          "leader": "openbot-hub/openbot"
+        },
+        "LLM": {
+          "repositories": 27,
+          "totalStars": 105099,
+          "star24h": 265,
+          "star7d": 3228,
+          "star30d": 8745,
+          "star90d": 35122,
+          "star365d": 95697,
+          "averageSignal": 67,
+          "averageAcceleration": 3.44,
+          "leader": "future-agi/future-agi"
+        },
+        "Local AI": {
+          "repositories": 21,
+          "totalStars": 111435,
+          "star24h": 796,
+          "star7d": 6426,
+          "star30d": 20889,
+          "star90d": 45025,
+          "star365d": 94402,
+          "averageSignal": 69,
+          "averageAcceleration": 4.15,
+          "leader": "fastrepl/anarlog"
+        },
+        "RAG": {
+          "repositories": 13,
+          "totalStars": 61555,
+          "star24h": 135,
+          "star7d": 2348,
+          "star30d": 5402,
+          "star90d": 20697,
+          "star365d": 60319,
+          "averageSignal": 67,
+          "averageAcceleration": 4.22,
+          "leader": "future-agi/future-agi"
+        },
+        "Computer Use": {
+          "repositories": 5,
+          "totalStars": 14314,
+          "star24h": 52,
+          "star7d": 889,
+          "star30d": 2087,
+          "star90d": 7135,
+          "star365d": 10712,
+          "averageSignal": 74,
+          "averageAcceleration": 14.07,
+          "leader": "tu95/Skypro"
+        },
+        "AI Image": {
+          "repositories": 3,
+          "totalStars": 1374,
+          "star24h": 4,
+          "star7d": 40,
+          "star30d": 191,
+          "star90d": 621,
+          "star365d": 1374,
+          "averageSignal": 59,
+          "averageAcceleration": 1,
+          "leader": "artokun/comfyui-mcp"
+        },
+        "AI Video": {
+          "repositories": 0,
+          "totalStars": 0,
+          "star24h": 0,
+          "star7d": 0,
+          "star30d": 0,
+          "star90d": 0,
+          "star365d": 0,
+          "averageSignal": 0,
+          "averageAcceleration": 0,
+          "leader": null
+        }
+      },
+      "repositories": [
+        {
+          "fullName": "Wilson1030/RigLock",
+          "stars": 35,
+          "star24h": 0,
+          "star7d": 35,
+          "star30d": 35,
+          "star90d": 35,
+          "star365d": 35,
+          "signal": 100,
+          "acceleration": 8,
+          "categories": [
+            "Local AI",
+            "Agent",
+            "MCP",
+            "LLM"
+          ]
+        },
+        {
+          "fullName": "aigameshq/awesome-astra-games",
+          "stars": 21,
+          "star24h": 0,
+          "star7d": 21,
+          "star30d": 21,
+          "star90d": 21,
+          "star365d": 21,
+          "signal": 100,
+          "acceleration": 5.2,
+          "categories": [
+            "Coding"
+          ]
+        },
+        {
+          "fullName": "unrealm-ai/kikoteam",
+          "stars": 95,
+          "star24h": 0,
+          "star7d": 89,
+          "star30d": 95,
+          "star90d": 95,
+          "star365d": 95,
+          "signal": 97,
+          "acceleration": 11.75,
+          "categories": [
+            "MCP",
+            "Agent"
+          ]
+        },
+        {
+          "fullName": "nickhuuu/OfferBuddy",
+          "stars": 265,
+          "star24h": 0,
+          "star7d": 251,
+          "star30d": 265,
+          "star90d": 265,
+          "star365d": 265,
+          "signal": 97,
+          "acceleration": 42.6667,
+          "categories": [
+            "RAG",
+            "Agent",
+            "MCP",
+            "LLM"
+          ]
+        },
+        {
+          "fullName": "sommons-1589/headhunter-ai-job-search-agent",
+          "stars": 44,
+          "star24h": 0,
+          "star7d": 44,
+          "star30d": 44,
+          "star90d": 44,
+          "star365d": 44,
+          "signal": 96,
+          "acceleration": 9.8,
+          "categories": [
+            "Agent",
+            "Local AI"
+          ]
+        },
+        {
+          "fullName": "Mars-CRM-Agent/OpenSkydive",
+          "stars": 318,
+          "star24h": 25,
+          "star7d": 223,
+          "star30d": 318,
+          "star90d": 318,
+          "star365d": 318,
+          "signal": 94,
+          "acceleration": 2.28,
+          "categories": [
+            "Computer Use",
+            "Agent",
+            "MCP"
+          ]
+        },
+        {
+          "fullName": "mirabase/mirabase",
+          "stars": 1321,
+          "star24h": 101,
+          "star7d": 794,
+          "star30d": 1321,
+          "star90d": 1321,
+          "star365d": 1321,
+          "signal": 94,
+          "acceleration": 1.8159,
+          "categories": [
+            "RAG",
+            "Agent",
+            "MCP",
+            "LLM"
+          ]
+        },
+        {
+          "fullName": "tu95/Skypro",
+          "stars": 459,
+          "star24h": 0,
+          "star7d": 457,
+          "star30d": 459,
+          "star90d": 459,
+          "star365d": 459,
+          "signal": 94,
+          "acceleration": 66,
+          "categories": [
+            "Computer Use"
+          ]
+        },
+        {
+          "fullName": "HarvardMadSys/hybridInference",
+          "stars": 139,
+          "star24h": 0,
+          "star7d": 105,
+          "star30d": 112,
+          "star90d": 130,
+          "star365d": 139,
+          "signal": 91,
+          "acceleration": 15.7143,
+          "categories": [
+            "Local AI",
+            "LLM"
+          ]
+        },
+        {
+          "fullName": "fastrepl/anarlog",
+          "stars": 13849,
+          "star24h": 460,
+          "star7d": 3665,
+          "star30d": 3898,
+          "star90d": 4537,
+          "star365d": 6868,
+          "signal": 88,
+          "acceleration": 35.9804,
+          "categories": [
+            "MCP",
+            "Local AI"
+          ]
+        },
+        {
+          "fullName": "DEEIX-AI/plinth",
+          "stars": 135,
+          "star24h": 0,
+          "star7d": 60,
+          "star30d": 136,
+          "star90d": 136,
+          "star365d": 136,
+          "signal": 83,
+          "acceleration": 1.625,
+          "categories": [
+            "Local AI"
+          ]
+        },
+        {
+          "fullName": "future-agi/future-agi",
+          "stars": 3893,
+          "star24h": 0,
+          "star7d": 856,
+          "star30d": 1609,
+          "star90d": 1844,
+          "star365d": 3895,
+          "signal": 80,
+          "acceleration": 1.2496,
+          "categories": [
+            "Agent",
+            "LLM",
+            "RAG"
+          ]
+        },
+        {
+          "fullName": "openbot-hub/openbot",
+          "stars": 19093,
+          "star24h": 227,
+          "star7d": 1343,
+          "star30d": 8591,
+          "star90d": 18867,
+          "star365d": 19093,
+          "signal": 76,
+          "acceleration": 0.7953,
+          "categories": [
+            "Agent",
+            "Coding",
+            "Local AI"
+          ]
+        },
+        {
+          "fullName": "converge-ai-labs/agent-foundation",
+          "stars": 2494,
+          "star24h": 0,
+          "star7d": 252,
+          "star30d": 977,
+          "star90d": 2490,
+          "star365d": 2494,
+          "signal": 74,
+          "acceleration": 1.0363,
+          "categories": [
+            "Agent"
+          ]
+        },
+        {
+          "fullName": "xalgorix/xalgorix",
+          "stars": 1728,
+          "star24h": 9,
+          "star7d": 104,
+          "star30d": 258,
+          "star90d": 622,
+          "star365d": 1728,
+          "signal": 74,
+          "acceleration": 2.6585,
+          "categories": [
+            "Local AI",
+            "Agent",
+            "LLM"
+          ]
+        },
+        {
+          "fullName": "Sagargupta16/awesome-mcp-servers",
+          "stars": 847,
+          "star24h": 59,
+          "star7d": 225,
+          "star30d": 674,
+          "star90d": 842,
+          "star365d": 847,
+          "signal": 74,
+          "acceleration": 1.2432,
+          "categories": [
+            "MCP",
+            "LLM"
+          ]
+        },
+        {
+          "fullName": "TencentCloud/Octop",
+          "stars": 13907,
+          "star24h": 0,
+          "star7d": 361,
+          "star30d": 1573,
+          "star90d": 9155,
+          "star365d": 13907,
+          "signal": 71,
+          "acceleration": 0.8993,
+          "categories": [
+            "Agent"
+          ]
+        },
+        {
+          "fullName": "makecindy/cindy",
+          "stars": 11466,
+          "star24h": 54,
+          "star7d": 180,
+          "star30d": 948,
+          "star90d": 8726,
+          "star365d": 11466,
+          "signal": 71,
+          "acceleration": 1.1783,
+          "categories": [
+            "Agent",
+            "LLM"
+          ]
+        },
+        {
+          "fullName": "nexu-io/opengame",
+          "stars": 7563,
+          "star24h": 67,
+          "star7d": 403,
+          "star30d": 7563,
+          "star90d": 7563,
+          "star365d": 7563,
+          "signal": 70,
+          "acceleration": 0.7786,
+          "categories": [
+            "Agent",
+            "MCP",
+            "Coding"
+          ]
+        },
+        {
+          "fullName": "GHSaiMo/antigravity-mobile",
+          "stars": 306,
+          "star24h": 0,
+          "star7d": 49,
+          "star30d": 277,
+          "star90d": 299,
+          "star365d": 306,
+          "signal": 69,
+          "acceleration": 0.8182,
+          "categories": [
+            "Agent",
+            "MCP",
+            "Local AI"
+          ]
+        },
+        {
+          "fullName": "jaisurya-dev-art/rigby2d",
+          "stars": 694,
+          "star24h": 0,
+          "star7d": 84,
+          "star30d": 341,
+          "star90d": 694,
+          "star365d": 694,
+          "signal": 68,
+          "acceleration": 0.8476,
+          "categories": [
+            "MCP"
+          ]
+        },
+        {
+          "fullName": "justrach/firelang",
+          "stars": 116,
+          "star24h": 0,
+          "star7d": 34,
+          "star30d": 116,
+          "star90d": 116,
+          "star365d": 116,
+          "signal": 66,
+          "acceleration": 0.4483,
+          "categories": [
+            "Coding",
+            "Agent"
+          ]
+        },
+        {
+          "fullName": "LIghtJUNction/ssmcp",
+          "stars": 24,
+          "star24h": 3,
+          "star7d": 5,
+          "star30d": 18,
+          "star90d": 24,
+          "star365d": 24,
+          "signal": 66,
+          "acceleration": 1,
+          "categories": [
+            "MCP",
+            "Agent"
+          ]
+        },
+        {
+          "fullName": "Ontos-AI/knowhere",
+          "stars": 4346,
+          "star24h": 0,
+          "star7d": 69,
+          "star30d": 327,
+          "star90d": 1030,
+          "star365d": 4346,
+          "signal": 66,
+          "acceleration": 1.1045,
+          "categories": [
+            "RAG",
+            "Agent"
+          ]
+        },
+        {
+          "fullName": "Fanzzzd/agent-screen",
+          "stars": 41,
+          "star24h": 2,
+          "star7d": 11,
+          "star30d": 36,
+          "star90d": 41,
+          "star365d": 41,
+          "signal": 65,
+          "acceleration": 0.5714,
+          "categories": [
+            "Computer Use",
+            "Agent",
+            "MCP"
+          ]
+        },
+        {
+          "fullName": "omnigent-ai/omnigent",
+          "stars": 11919,
+          "star24h": 13,
+          "star7d": 84,
+          "star30d": 420,
+          "star90d": 1780,
+          "star365d": 11919,
+          "signal": 65,
+          "acceleration": 0.8318,
+          "categories": [
+            "Agent",
+            "Coding",
+            "LLM"
+          ]
+        },
+        {
+          "fullName": "wudahua/MCP_CREO_MechDog",
+          "stars": 89,
+          "star24h": 0,
+          "star7d": 18,
+          "star30d": 56,
+          "star90d": 89,
+          "star365d": 89,
+          "signal": 65,
+          "acceleration": 0.92,
+          "categories": [
+            "LLM",
+            "MCP"
+          ]
+        },
+        {
+          "fullName": "melgarafael/DeskcommCRM",
+          "stars": 5804,
+          "star24h": 11,
+          "star7d": 48,
+          "star30d": 292,
+          "star90d": 1959,
+          "star365d": 5804,
+          "signal": 64,
+          "acceleration": 0.9138,
+          "categories": [
+            "MCP",
+            "RAG"
+          ]
+        },
+        {
+          "fullName": "OpenWhispr/openwhispr",
+          "stars": 14052,
+          "star24h": 51,
+          "star7d": 413,
+          "star30d": 1905,
+          "star90d": 5576,
+          "star365d": 13526,
+          "signal": 64,
+          "acceleration": 0.6667,
+          "categories": [
+            "Local AI"
+          ]
+        },
+        {
+          "fullName": "zju3dv/PhysStudio",
+          "stars": 149,
+          "star24h": 0,
+          "star7d": 34,
+          "star30d": 111,
+          "star90d": 149,
+          "star365d": 149,
+          "signal": 64,
+          "acceleration": 0.52,
+          "categories": [
+            "Coding"
+          ]
+        },
+        {
+          "fullName": "margince/margince",
+          "stars": 32,
+          "star24h": 0,
+          "star7d": 4,
+          "star30d": 5,
+          "star90d": 11,
+          "star365d": 32,
+          "signal": 63,
+          "acceleration": 1.8,
+          "categories": [
+            "MCP"
+          ]
+        },
+        {
+          "fullName": "skyelan1999/aide",
+          "stars": 610,
+          "star24h": 0,
+          "star7d": 55,
+          "star30d": 373,
+          "star90d": 609,
+          "star365d": 610,
+          "signal": 63,
+          "acceleration": 0.5505,
+          "categories": [
+            "Coding",
+            "Local AI",
+            "Agent",
+            "MCP"
+          ]
+        },
+        {
+          "fullName": "sol1560/Captae",
+          "stars": 2619,
+          "star24h": 0,
+          "star7d": 92,
+          "star30d": 2619,
+          "star90d": 2619,
+          "star365d": 2619,
+          "signal": 62,
+          "acceleration": 0.5575,
+          "categories": [
+            "MCP",
+            "Local AI"
+          ]
+        },
+        {
+          "fullName": "rlaope/oh-my-hermes",
+          "stars": 6854,
+          "star24h": 0,
+          "star7d": 95,
+          "star30d": 877,
+          "star90d": 3968,
+          "star365d": 6854,
+          "signal": 62,
+          "acceleration": 0.5263,
+          "categories": [
+            "Coding",
+            "Agent",
+            "Local AI"
+          ]
+        },
+        {
+          "fullName": "SakanaAI/SakanaCode",
+          "stars": 341,
+          "star24h": 0,
+          "star7d": 63,
+          "star30d": 341,
+          "star90d": 341,
+          "star365d": 341,
+          "signal": 60,
+          "acceleration": 0.2403,
+          "categories": [
+            "Agent",
+            "Coding"
+          ]
+        },
+        {
+          "fullName": "cropflre/nowen-note",
+          "stars": 862,
+          "star24h": 0,
+          "star7d": 54,
+          "star30d": 232,
+          "star90d": 331,
+          "star365d": 862,
+          "signal": 60,
+          "acceleration": 0.7108,
+          "categories": [
+            "RAG",
+            "MCP",
+            "Coding"
+          ]
+        },
+        {
+          "fullName": "kilolonion/agent-vscreen",
+          "stars": 312,
+          "star24h": 0,
+          "star7d": 22,
+          "star30d": 144,
+          "star90d": 311,
+          "star365d": 311,
+          "signal": 60,
+          "acceleration": 0.8438,
+          "categories": [
+            "Computer Use",
+            "Agent",
+            "MCP",
+            "LLM"
+          ]
+        },
+        {
+          "fullName": "poco-ai/Agentero",
+          "stars": 3346,
+          "star24h": 0,
+          "star7d": 65,
+          "star30d": 487,
+          "star90d": 2597,
+          "star365d": 3346,
+          "signal": 60,
+          "acceleration": 0.5983,
+          "categories": [
+            "RAG",
+            "Agent",
+            "MCP",
+            "LLM"
+          ]
+        },
+        {
+          "fullName": "browseros-ai/BrowserOS",
+          "stars": 14796,
+          "star24h": 0,
+          "star7d": 80,
+          "star30d": 363,
+          "star90d": 1180,
+          "star365d": 6812,
+          "signal": 59,
+          "acceleration": 1.0241,
+          "categories": [
+            "Agent",
+            "MCP",
+            "LLM",
+            "Local AI"
+          ]
+        },
+        {
+          "fullName": "vastsa/PI-Desktop",
+          "stars": 8722,
+          "star24h": 20,
+          "star7d": 128,
+          "star30d": 604,
+          "star90d": 3179,
+          "star365d": 8694,
+          "signal": 59,
+          "acceleration": 1.1667,
+          "categories": [
+            "Agent",
+            "MCP",
+            "Coding",
+            "Local AI"
+          ]
+        },
+        {
+          "fullName": "EverMind-AI/EverOS",
+          "stars": 14162,
+          "star24h": 23,
+          "star7d": 57,
+          "star30d": 219,
+          "star90d": 1090,
+          "star365d": 12935,
+          "signal": 59,
+          "acceleration": 0.9538,
+          "categories": [
+            "Coding",
+            "Local AI",
+            "RAG",
+            "Agent",
+            "MCP",
+            "LLM"
+          ]
+        },
+        {
+          "fullName": "ShounakPatra/Solus",
+          "stars": 44,
+          "star24h": 0,
+          "star7d": 8,
+          "star30d": 41,
+          "star90d": 43,
+          "star365d": 44,
+          "signal": 59,
+          "acceleration": 1,
+          "categories": [
+            "RAG",
+            "LLM",
+            "AI Image"
+          ]
+        },
+        {
+          "fullName": "ExplosiveCoderflome/AI-Novel-Writing-Assistant",
+          "stars": 3831,
+          "star24h": 0,
+          "star7d": 89,
+          "star30d": 294,
+          "star90d": 871,
+          "star365d": 3820,
+          "signal": 59,
+          "acceleration": 1.0805,
+          "categories": [
+            "RAG",
+            "Agent",
+            "LLM"
+          ]
+        },
+        {
+          "fullName": "501NoClue/magpie-gemini-web",
+          "stars": 296,
+          "star24h": 0,
+          "star7d": 13,
+          "star30d": 65,
+          "star90d": 296,
+          "star365d": 296,
+          "signal": 59,
+          "acceleration": 1,
+          "categories": [
+            "AI Image"
+          ]
+        },
+        {
+          "fullName": "amitshekhariitbhu/ai-system-design",
+          "stars": 1240,
+          "star24h": 0,
+          "star7d": 24,
+          "star30d": 153,
+          "star90d": 1036,
+          "star365d": 1240,
+          "signal": 59,
+          "acceleration": 0.8788,
+          "categories": [
+            "RAG",
+            "LLM"
+          ]
+        },
+        {
+          "fullName": "artokun/comfyui-mcp",
+          "stars": 1034,
+          "star24h": 4,
+          "star7d": 19,
+          "star30d": 85,
+          "star90d": 282,
+          "star365d": 1034,
+          "signal": 58,
+          "acceleration": 1,
+          "categories": [
+            "Agent",
+            "MCP",
+            "Local AI",
+            "LLM",
+            "AI Image"
+          ]
+        },
+        {
+          "fullName": "nekko-labs/nekko-agent",
+          "stars": 23,
+          "star24h": 1,
+          "star7d": 2,
+          "star30d": 11,
+          "star90d": 22,
+          "star365d": 23,
+          "signal": 58,
+          "acceleration": 1.4,
+          "categories": [
+            "Local AI",
+            "Agent",
+            "MCP",
+            "LLM"
+          ]
+        },
+        {
+          "fullName": "yetone/cumora",
+          "stars": 4399,
+          "star24h": 0,
+          "star7d": 53,
+          "star30d": 180,
+          "star90d": 585,
+          "star365d": 4399,
+          "signal": 58,
+          "acceleration": 0.7342,
+          "categories": [
+            "Coding",
+            "Agent"
+          ]
+        },
+        {
+          "fullName": "study8677/awesome-architecture",
+          "stars": 2637,
+          "star24h": 0,
+          "star7d": 17,
+          "star30d": 90,
+          "star90d": 300,
+          "star365d": 2637,
+          "signal": 58,
+          "acceleration": 0.9167,
+          "categories": [
+            "Agent",
+            "Coding",
+            "RAG",
+            "LLM"
+          ]
+        },
+        {
+          "fullName": "mixelpixx/KiCAD-MCP-Server",
+          "stars": 4094,
+          "star24h": 0,
+          "star7d": 99,
+          "star30d": 565,
+          "star90d": 1663,
+          "star365d": 3914,
+          "signal": 58,
+          "acceleration": 0.8595,
+          "categories": [
+            "MCP",
+            "LLM"
+          ]
+        },
+        {
+          "fullName": "Natively-AI-assistant/natively-cluely-ai-assistant",
+          "stars": 3586,
+          "star24h": 0,
+          "star7d": 40,
+          "star30d": 220,
+          "star90d": 1033,
+          "star365d": 3585,
+          "signal": 58,
+          "acceleration": 0.8333,
+          "categories": [
+            "Local AI",
+            "Agent",
+            "Coding",
+            "LLM"
+          ]
+        },
+        {
+          "fullName": "ChatLab/ChatLab",
+          "stars": 7824,
+          "star24h": 0,
+          "star7d": 32,
+          "star30d": 158,
+          "star90d": 464,
+          "star365d": 7537,
+          "signal": 57,
+          "acceleration": 0.8222,
+          "categories": [
+            "Local AI",
+            "Agent"
+          ]
+        },
+        {
+          "fullName": "qianhaoq/dota2.ai",
+          "stars": 41,
+          "star24h": 0,
+          "star7d": 4,
+          "star30d": 41,
+          "star90d": 41,
+          "star365d": 41,
+          "signal": 57,
+          "acceleration": 1.2857,
+          "categories": [
+            "MCP",
+            "LLM"
+          ]
+        },
+        {
+          "fullName": "deusyu/translate-book",
+          "stars": 2623,
+          "star24h": 0,
+          "star7d": 26,
+          "star30d": 158,
+          "star90d": 656,
+          "star365d": 2623,
+          "signal": 57,
+          "acceleration": 0.7045,
+          "categories": [
+            "Coding",
+            "LLM",
+            "Agent"
+          ]
+        },
+        {
+          "fullName": "tiann/hapi",
+          "stars": 5687,
+          "star24h": 11,
+          "star7d": 42,
+          "star30d": 247,
+          "star90d": 615,
+          "star365d": 5489,
+          "signal": 57,
+          "acceleration": 0.7231,
+          "categories": [
+            "Coding"
+          ]
+        },
+        {
+          "fullName": "rocketride-org/rocketride-server",
+          "stars": 19804,
+          "star24h": 0,
+          "star7d": 16,
+          "star30d": 72,
+          "star90d": 8010,
+          "star365d": 19804,
+          "signal": 57,
+          "acceleration": 0.9545,
+          "categories": [
+            "RAG",
+            "Agent",
+            "MCP",
+            "LLM"
+          ]
+        },
+        {
+          "fullName": "siddsachar/row-bot",
+          "stars": 1700,
+          "star24h": 0,
+          "star7d": 3,
+          "star30d": 14,
+          "star90d": 209,
+          "star365d": 1700,
+          "signal": 56,
+          "acceleration": 1.6,
+          "categories": [
+            "Coding",
+            "Local AI",
+            "Agent",
+            "LLM"
+          ]
+        },
+        {
+          "fullName": "CursorTouch/Windows-MCP",
+          "stars": 13184,
+          "star24h": 25,
+          "star7d": 176,
+          "star30d": 1130,
+          "star90d": 6006,
+          "star365d": 9583,
+          "signal": 56,
+          "acceleration": 0.6534,
+          "categories": [
+            "MCP",
+            "Computer Use"
+          ]
+        },
+        {
+          "fullName": "cyq114514/Re-BiliTerminal",
+          "stars": 38,
+          "star24h": 0,
+          "star7d": 3,
+          "star30d": 12,
+          "star90d": 35,
+          "star365d": 38,
+          "signal": 56,
+          "acceleration": 1,
+          "categories": [
+            "Coding"
+          ]
+        },
+        {
+          "fullName": "seira-bot/seira",
+          "stars": 124,
+          "star24h": 1,
+          "star7d": 5,
+          "star30d": 90,
+          "star90d": 124,
+          "star365d": 124,
+          "signal": 55,
+          "acceleration": 0.5882,
+          "categories": [
+            "Local AI",
+            "Agent",
+            "MCP",
+            "Coding",
+            "LLM"
           ]
         }
       ]
@@ -175011,6 +175022,1066 @@
           "categories": [
             "Agent",
             "MCP"
+          ]
+        }
+      ]
+    },
+    {
+      "at": "2026-12-24T05:58:24.329Z",
+      "summary": {
+        "repositories": 60,
+        "qualifiedRepositories": 27,
+        "averageSignal": 68,
+        "star24h": 1167,
+        "star7d": 11703,
+        "fastest24hRepo": "fastrepl/anarlog"
+      },
+      "categories": {
+        "Agent": {
+          "repositories": 38,
+          "totalStars": 175702,
+          "star24h": 550,
+          "star7d": 6054,
+          "star30d": 29571,
+          "star90d": 80466,
+          "star365d": 166165,
+          "averageSignal": 69,
+          "averageAcceleration": 2.8,
+          "leader": "openbot-hub/openbot"
+        },
+        "MCP": {
+          "repositories": 30,
+          "totalStars": 115016,
+          "star24h": 802,
+          "star7d": 6778,
+          "star30d": 22229,
+          "star90d": 46157,
+          "star365d": 95014,
+          "averageSignal": 69,
+          "averageAcceleration": 4.15,
+          "leader": "fastrepl/anarlog"
+        },
+        "Coding": {
+          "repositories": 20,
+          "totalStars": 91206,
+          "star24h": 362,
+          "star7d": 2560,
+          "star30d": 20479,
+          "star90d": 41571,
+          "star365d": 89752,
+          "averageSignal": 63,
+          "averageAcceleration": 0.99,
+          "leader": "openbot-hub/openbot"
+        },
+        "LLM": {
+          "repositories": 27,
+          "totalStars": 105099,
+          "star24h": 265,
+          "star7d": 3228,
+          "star30d": 8745,
+          "star90d": 35122,
+          "star365d": 95697,
+          "averageSignal": 67,
+          "averageAcceleration": 3.44,
+          "leader": "future-agi/future-agi"
+        },
+        "Local AI": {
+          "repositories": 21,
+          "totalStars": 111435,
+          "star24h": 796,
+          "star7d": 6426,
+          "star30d": 20889,
+          "star90d": 45025,
+          "star365d": 94402,
+          "averageSignal": 69,
+          "averageAcceleration": 4.15,
+          "leader": "fastrepl/anarlog"
+        },
+        "RAG": {
+          "repositories": 13,
+          "totalStars": 61555,
+          "star24h": 135,
+          "star7d": 2348,
+          "star30d": 5402,
+          "star90d": 20697,
+          "star365d": 60319,
+          "averageSignal": 67,
+          "averageAcceleration": 4.22,
+          "leader": "future-agi/future-agi"
+        },
+        "Computer Use": {
+          "repositories": 5,
+          "totalStars": 14314,
+          "star24h": 52,
+          "star7d": 889,
+          "star30d": 2087,
+          "star90d": 7135,
+          "star365d": 10712,
+          "averageSignal": 74,
+          "averageAcceleration": 14.07,
+          "leader": "tu95/Skypro"
+        },
+        "AI Image": {
+          "repositories": 3,
+          "totalStars": 1374,
+          "star24h": 4,
+          "star7d": 40,
+          "star30d": 191,
+          "star90d": 621,
+          "star365d": 1374,
+          "averageSignal": 59,
+          "averageAcceleration": 1,
+          "leader": "artokun/comfyui-mcp"
+        },
+        "AI Video": {
+          "repositories": 0,
+          "totalStars": 0,
+          "star24h": 0,
+          "star7d": 0,
+          "star30d": 0,
+          "star90d": 0,
+          "star365d": 0,
+          "averageSignal": 0,
+          "averageAcceleration": 0,
+          "leader": null
+        }
+      },
+      "repositories": [
+        {
+          "fullName": "Wilson1030/RigLock",
+          "stars": 35,
+          "star24h": 0,
+          "star7d": 35,
+          "star30d": 35,
+          "star90d": 35,
+          "star365d": 35,
+          "signal": 100,
+          "acceleration": 8,
+          "categories": [
+            "Local AI",
+            "Agent",
+            "MCP",
+            "LLM"
+          ]
+        },
+        {
+          "fullName": "aigameshq/awesome-astra-games",
+          "stars": 21,
+          "star24h": 0,
+          "star7d": 21,
+          "star30d": 21,
+          "star90d": 21,
+          "star365d": 21,
+          "signal": 100,
+          "acceleration": 5.2,
+          "categories": [
+            "Coding"
+          ]
+        },
+        {
+          "fullName": "unrealm-ai/kikoteam",
+          "stars": 95,
+          "star24h": 0,
+          "star7d": 89,
+          "star30d": 95,
+          "star90d": 95,
+          "star365d": 95,
+          "signal": 97,
+          "acceleration": 11.75,
+          "categories": [
+            "MCP",
+            "Agent"
+          ]
+        },
+        {
+          "fullName": "nickhuuu/OfferBuddy",
+          "stars": 265,
+          "star24h": 0,
+          "star7d": 251,
+          "star30d": 265,
+          "star90d": 265,
+          "star365d": 265,
+          "signal": 97,
+          "acceleration": 42.6667,
+          "categories": [
+            "RAG",
+            "Agent",
+            "MCP",
+            "LLM"
+          ]
+        },
+        {
+          "fullName": "sommons-1589/headhunter-ai-job-search-agent",
+          "stars": 44,
+          "star24h": 0,
+          "star7d": 44,
+          "star30d": 44,
+          "star90d": 44,
+          "star365d": 44,
+          "signal": 96,
+          "acceleration": 9.8,
+          "categories": [
+            "Agent",
+            "Local AI"
+          ]
+        },
+        {
+          "fullName": "Mars-CRM-Agent/OpenSkydive",
+          "stars": 318,
+          "star24h": 25,
+          "star7d": 223,
+          "star30d": 318,
+          "star90d": 318,
+          "star365d": 318,
+          "signal": 94,
+          "acceleration": 2.28,
+          "categories": [
+            "Computer Use",
+            "Agent",
+            "MCP"
+          ]
+        },
+        {
+          "fullName": "mirabase/mirabase",
+          "stars": 1321,
+          "star24h": 101,
+          "star7d": 794,
+          "star30d": 1321,
+          "star90d": 1321,
+          "star365d": 1321,
+          "signal": 94,
+          "acceleration": 1.8159,
+          "categories": [
+            "RAG",
+            "Agent",
+            "MCP",
+            "LLM"
+          ]
+        },
+        {
+          "fullName": "tu95/Skypro",
+          "stars": 459,
+          "star24h": 0,
+          "star7d": 457,
+          "star30d": 459,
+          "star90d": 459,
+          "star365d": 459,
+          "signal": 94,
+          "acceleration": 66,
+          "categories": [
+            "Computer Use"
+          ]
+        },
+        {
+          "fullName": "HarvardMadSys/hybridInference",
+          "stars": 139,
+          "star24h": 0,
+          "star7d": 105,
+          "star30d": 112,
+          "star90d": 130,
+          "star365d": 139,
+          "signal": 91,
+          "acceleration": 15.7143,
+          "categories": [
+            "Local AI",
+            "LLM"
+          ]
+        },
+        {
+          "fullName": "fastrepl/anarlog",
+          "stars": 13849,
+          "star24h": 460,
+          "star7d": 3665,
+          "star30d": 3898,
+          "star90d": 4537,
+          "star365d": 6868,
+          "signal": 88,
+          "acceleration": 35.9804,
+          "categories": [
+            "MCP",
+            "Local AI"
+          ]
+        },
+        {
+          "fullName": "DEEIX-AI/plinth",
+          "stars": 135,
+          "star24h": 0,
+          "star7d": 60,
+          "star30d": 136,
+          "star90d": 136,
+          "star365d": 136,
+          "signal": 83,
+          "acceleration": 1.625,
+          "categories": [
+            "Local AI"
+          ]
+        },
+        {
+          "fullName": "future-agi/future-agi",
+          "stars": 3893,
+          "star24h": 0,
+          "star7d": 856,
+          "star30d": 1609,
+          "star90d": 1844,
+          "star365d": 3895,
+          "signal": 80,
+          "acceleration": 1.2496,
+          "categories": [
+            "Agent",
+            "LLM",
+            "RAG"
+          ]
+        },
+        {
+          "fullName": "openbot-hub/openbot",
+          "stars": 19093,
+          "star24h": 227,
+          "star7d": 1343,
+          "star30d": 8591,
+          "star90d": 18867,
+          "star365d": 19093,
+          "signal": 76,
+          "acceleration": 0.7953,
+          "categories": [
+            "Agent",
+            "Coding",
+            "Local AI"
+          ]
+        },
+        {
+          "fullName": "converge-ai-labs/agent-foundation",
+          "stars": 2494,
+          "star24h": 0,
+          "star7d": 252,
+          "star30d": 977,
+          "star90d": 2490,
+          "star365d": 2494,
+          "signal": 74,
+          "acceleration": 1.0363,
+          "categories": [
+            "Agent"
+          ]
+        },
+        {
+          "fullName": "xalgorix/xalgorix",
+          "stars": 1728,
+          "star24h": 9,
+          "star7d": 104,
+          "star30d": 258,
+          "star90d": 622,
+          "star365d": 1728,
+          "signal": 74,
+          "acceleration": 2.6585,
+          "categories": [
+            "Local AI",
+            "Agent",
+            "LLM"
+          ]
+        },
+        {
+          "fullName": "Sagargupta16/awesome-mcp-servers",
+          "stars": 847,
+          "star24h": 59,
+          "star7d": 225,
+          "star30d": 674,
+          "star90d": 842,
+          "star365d": 847,
+          "signal": 74,
+          "acceleration": 1.2432,
+          "categories": [
+            "MCP",
+            "LLM"
+          ]
+        },
+        {
+          "fullName": "TencentCloud/Octop",
+          "stars": 13907,
+          "star24h": 0,
+          "star7d": 361,
+          "star30d": 1573,
+          "star90d": 9155,
+          "star365d": 13907,
+          "signal": 71,
+          "acceleration": 0.8993,
+          "categories": [
+            "Agent"
+          ]
+        },
+        {
+          "fullName": "makecindy/cindy",
+          "stars": 11466,
+          "star24h": 54,
+          "star7d": 180,
+          "star30d": 948,
+          "star90d": 8726,
+          "star365d": 11466,
+          "signal": 71,
+          "acceleration": 1.1783,
+          "categories": [
+            "Agent",
+            "LLM"
+          ]
+        },
+        {
+          "fullName": "nexu-io/opengame",
+          "stars": 7563,
+          "star24h": 67,
+          "star7d": 403,
+          "star30d": 7563,
+          "star90d": 7563,
+          "star365d": 7563,
+          "signal": 70,
+          "acceleration": 0.7786,
+          "categories": [
+            "Agent",
+            "MCP",
+            "Coding"
+          ]
+        },
+        {
+          "fullName": "GHSaiMo/antigravity-mobile",
+          "stars": 306,
+          "star24h": 0,
+          "star7d": 49,
+          "star30d": 277,
+          "star90d": 299,
+          "star365d": 306,
+          "signal": 69,
+          "acceleration": 0.8182,
+          "categories": [
+            "Agent",
+            "MCP",
+            "Local AI"
+          ]
+        },
+        {
+          "fullName": "jaisurya-dev-art/rigby2d",
+          "stars": 694,
+          "star24h": 0,
+          "star7d": 84,
+          "star30d": 341,
+          "star90d": 694,
+          "star365d": 694,
+          "signal": 68,
+          "acceleration": 0.8476,
+          "categories": [
+            "MCP"
+          ]
+        },
+        {
+          "fullName": "justrach/firelang",
+          "stars": 116,
+          "star24h": 0,
+          "star7d": 34,
+          "star30d": 116,
+          "star90d": 116,
+          "star365d": 116,
+          "signal": 66,
+          "acceleration": 0.4483,
+          "categories": [
+            "Coding",
+            "Agent"
+          ]
+        },
+        {
+          "fullName": "LIghtJUNction/ssmcp",
+          "stars": 24,
+          "star24h": 3,
+          "star7d": 5,
+          "star30d": 18,
+          "star90d": 24,
+          "star365d": 24,
+          "signal": 66,
+          "acceleration": 1,
+          "categories": [
+            "MCP",
+            "Agent"
+          ]
+        },
+        {
+          "fullName": "Ontos-AI/knowhere",
+          "stars": 4346,
+          "star24h": 0,
+          "star7d": 69,
+          "star30d": 327,
+          "star90d": 1030,
+          "star365d": 4346,
+          "signal": 66,
+          "acceleration": 1.1045,
+          "categories": [
+            "RAG",
+            "Agent"
+          ]
+        },
+        {
+          "fullName": "Fanzzzd/agent-screen",
+          "stars": 41,
+          "star24h": 2,
+          "star7d": 11,
+          "star30d": 36,
+          "star90d": 41,
+          "star365d": 41,
+          "signal": 65,
+          "acceleration": 0.5714,
+          "categories": [
+            "Computer Use",
+            "Agent",
+            "MCP"
+          ]
+        },
+        {
+          "fullName": "omnigent-ai/omnigent",
+          "stars": 11919,
+          "star24h": 13,
+          "star7d": 84,
+          "star30d": 420,
+          "star90d": 1780,
+          "star365d": 11919,
+          "signal": 65,
+          "acceleration": 0.8318,
+          "categories": [
+            "Agent",
+            "Coding",
+            "LLM"
+          ]
+        },
+        {
+          "fullName": "wudahua/MCP_CREO_MechDog",
+          "stars": 89,
+          "star24h": 0,
+          "star7d": 18,
+          "star30d": 56,
+          "star90d": 89,
+          "star365d": 89,
+          "signal": 65,
+          "acceleration": 0.92,
+          "categories": [
+            "LLM",
+            "MCP"
+          ]
+        },
+        {
+          "fullName": "melgarafael/DeskcommCRM",
+          "stars": 5804,
+          "star24h": 11,
+          "star7d": 48,
+          "star30d": 292,
+          "star90d": 1959,
+          "star365d": 5804,
+          "signal": 64,
+          "acceleration": 0.9138,
+          "categories": [
+            "MCP",
+            "RAG"
+          ]
+        },
+        {
+          "fullName": "OpenWhispr/openwhispr",
+          "stars": 14052,
+          "star24h": 51,
+          "star7d": 413,
+          "star30d": 1905,
+          "star90d": 5576,
+          "star365d": 13526,
+          "signal": 64,
+          "acceleration": 0.6667,
+          "categories": [
+            "Local AI"
+          ]
+        },
+        {
+          "fullName": "zju3dv/PhysStudio",
+          "stars": 149,
+          "star24h": 0,
+          "star7d": 34,
+          "star30d": 111,
+          "star90d": 149,
+          "star365d": 149,
+          "signal": 64,
+          "acceleration": 0.52,
+          "categories": [
+            "Coding"
+          ]
+        },
+        {
+          "fullName": "margince/margince",
+          "stars": 32,
+          "star24h": 0,
+          "star7d": 4,
+          "star30d": 5,
+          "star90d": 11,
+          "star365d": 32,
+          "signal": 63,
+          "acceleration": 1.8,
+          "categories": [
+            "MCP"
+          ]
+        },
+        {
+          "fullName": "skyelan1999/aide",
+          "stars": 610,
+          "star24h": 0,
+          "star7d": 55,
+          "star30d": 373,
+          "star90d": 609,
+          "star365d": 610,
+          "signal": 63,
+          "acceleration": 0.5505,
+          "categories": [
+            "Coding",
+            "Local AI",
+            "Agent",
+            "MCP"
+          ]
+        },
+        {
+          "fullName": "sol1560/Captae",
+          "stars": 2619,
+          "star24h": 0,
+          "star7d": 92,
+          "star30d": 2619,
+          "star90d": 2619,
+          "star365d": 2619,
+          "signal": 62,
+          "acceleration": 0.5575,
+          "categories": [
+            "MCP",
+            "Local AI"
+          ]
+        },
+        {
+          "fullName": "rlaope/oh-my-hermes",
+          "stars": 6854,
+          "star24h": 0,
+          "star7d": 95,
+          "star30d": 877,
+          "star90d": 3968,
+          "star365d": 6854,
+          "signal": 62,
+          "acceleration": 0.5263,
+          "categories": [
+            "Coding",
+            "Agent",
+            "Local AI"
+          ]
+        },
+        {
+          "fullName": "SakanaAI/SakanaCode",
+          "stars": 341,
+          "star24h": 0,
+          "star7d": 63,
+          "star30d": 341,
+          "star90d": 341,
+          "star365d": 341,
+          "signal": 60,
+          "acceleration": 0.2403,
+          "categories": [
+            "Agent",
+            "Coding"
+          ]
+        },
+        {
+          "fullName": "cropflre/nowen-note",
+          "stars": 862,
+          "star24h": 0,
+          "star7d": 54,
+          "star30d": 232,
+          "star90d": 331,
+          "star365d": 862,
+          "signal": 60,
+          "acceleration": 0.7108,
+          "categories": [
+            "RAG",
+            "MCP",
+            "Coding"
+          ]
+        },
+        {
+          "fullName": "kilolonion/agent-vscreen",
+          "stars": 312,
+          "star24h": 0,
+          "star7d": 22,
+          "star30d": 144,
+          "star90d": 311,
+          "star365d": 311,
+          "signal": 60,
+          "acceleration": 0.8438,
+          "categories": [
+            "Computer Use",
+            "Agent",
+            "MCP",
+            "LLM"
+          ]
+        },
+        {
+          "fullName": "poco-ai/Agentero",
+          "stars": 3346,
+          "star24h": 0,
+          "star7d": 65,
+          "star30d": 487,
+          "star90d": 2597,
+          "star365d": 3346,
+          "signal": 60,
+          "acceleration": 0.5983,
+          "categories": [
+            "RAG",
+            "Agent",
+            "MCP",
+            "LLM"
+          ]
+        },
+        {
+          "fullName": "browseros-ai/BrowserOS",
+          "stars": 14796,
+          "star24h": 0,
+          "star7d": 80,
+          "star30d": 363,
+          "star90d": 1180,
+          "star365d": 6812,
+          "signal": 59,
+          "acceleration": 1.0241,
+          "categories": [
+            "Agent",
+            "MCP",
+            "LLM",
+            "Local AI"
+          ]
+        },
+        {
+          "fullName": "vastsa/PI-Desktop",
+          "stars": 8722,
+          "star24h": 20,
+          "star7d": 128,
+          "star30d": 604,
+          "star90d": 3179,
+          "star365d": 8694,
+          "signal": 59,
+          "acceleration": 1.1667,
+          "categories": [
+            "Agent",
+            "MCP",
+            "Coding",
+            "Local AI"
+          ]
+        },
+        {
+          "fullName": "EverMind-AI/EverOS",
+          "stars": 14162,
+          "star24h": 23,
+          "star7d": 57,
+          "star30d": 219,
+          "star90d": 1090,
+          "star365d": 12935,
+          "signal": 59,
+          "acceleration": 0.9538,
+          "categories": [
+            "Coding",
+            "Local AI",
+            "RAG",
+            "Agent",
+            "MCP",
+            "LLM"
+          ]
+        },
+        {
+          "fullName": "ShounakPatra/Solus",
+          "stars": 44,
+          "star24h": 0,
+          "star7d": 8,
+          "star30d": 41,
+          "star90d": 43,
+          "star365d": 44,
+          "signal": 59,
+          "acceleration": 1,
+          "categories": [
+            "RAG",
+            "LLM",
+            "AI Image"
+          ]
+        },
+        {
+          "fullName": "ExplosiveCoderflome/AI-Novel-Writing-Assistant",
+          "stars": 3831,
+          "star24h": 0,
+          "star7d": 89,
+          "star30d": 294,
+          "star90d": 871,
+          "star365d": 3820,
+          "signal": 59,
+          "acceleration": 1.0805,
+          "categories": [
+            "RAG",
+            "Agent",
+            "LLM"
+          ]
+        },
+        {
+          "fullName": "501NoClue/magpie-gemini-web",
+          "stars": 296,
+          "star24h": 0,
+          "star7d": 13,
+          "star30d": 65,
+          "star90d": 296,
+          "star365d": 296,
+          "signal": 59,
+          "acceleration": 1,
+          "categories": [
+            "AI Image"
+          ]
+        },
+        {
+          "fullName": "amitshekhariitbhu/ai-system-design",
+          "stars": 1240,
+          "star24h": 0,
+          "star7d": 24,
+          "star30d": 153,
+          "star90d": 1036,
+          "star365d": 1240,
+          "signal": 59,
+          "acceleration": 0.8788,
+          "categories": [
+            "RAG",
+            "LLM"
+          ]
+        },
+        {
+          "fullName": "artokun/comfyui-mcp",
+          "stars": 1034,
+          "star24h": 4,
+          "star7d": 19,
+          "star30d": 85,
+          "star90d": 282,
+          "star365d": 1034,
+          "signal": 58,
+          "acceleration": 1,
+          "categories": [
+            "Agent",
+            "MCP",
+            "Local AI",
+            "LLM",
+            "AI Image"
+          ]
+        },
+        {
+          "fullName": "nekko-labs/nekko-agent",
+          "stars": 23,
+          "star24h": 1,
+          "star7d": 2,
+          "star30d": 11,
+          "star90d": 22,
+          "star365d": 23,
+          "signal": 58,
+          "acceleration": 1.4,
+          "categories": [
+            "Local AI",
+            "Agent",
+            "MCP",
+            "LLM"
+          ]
+        },
+        {
+          "fullName": "yetone/cumora",
+          "stars": 4399,
+          "star24h": 0,
+          "star7d": 53,
+          "star30d": 180,
+          "star90d": 585,
+          "star365d": 4399,
+          "signal": 58,
+          "acceleration": 0.7342,
+          "categories": [
+            "Coding",
+            "Agent"
+          ]
+        },
+        {
+          "fullName": "study8677/awesome-architecture",
+          "stars": 2637,
+          "star24h": 0,
+          "star7d": 17,
+          "star30d": 90,
+          "star90d": 300,
+          "star365d": 2637,
+          "signal": 58,
+          "acceleration": 0.9167,
+          "categories": [
+            "Agent",
+            "Coding",
+            "RAG",
+            "LLM"
+          ]
+        },
+        {
+          "fullName": "mixelpixx/KiCAD-MCP-Server",
+          "stars": 4094,
+          "star24h": 0,
+          "star7d": 99,
+          "star30d": 565,
+          "star90d": 1663,
+          "star365d": 3914,
+          "signal": 58,
+          "acceleration": 0.8595,
+          "categories": [
+            "MCP",
+            "LLM"
+          ]
+        },
+        {
+          "fullName": "Natively-AI-assistant/natively-cluely-ai-assistant",
+          "stars": 3586,
+          "star24h": 0,
+          "star7d": 40,
+          "star30d": 220,
+          "star90d": 1033,
+          "star365d": 3585,
+          "signal": 58,
+          "acceleration": 0.8333,
+          "categories": [
+            "Local AI",
+            "Agent",
+            "Coding",
+            "LLM"
+          ]
+        },
+        {
+          "fullName": "ChatLab/ChatLab",
+          "stars": 7824,
+          "star24h": 0,
+          "star7d": 32,
+          "star30d": 158,
+          "star90d": 464,
+          "star365d": 7537,
+          "signal": 57,
+          "acceleration": 0.8222,
+          "categories": [
+            "Local AI",
+            "Agent"
+          ]
+        },
+        {
+          "fullName": "qianhaoq/dota2.ai",
+          "stars": 41,
+          "star24h": 0,
+          "star7d": 4,
+          "star30d": 41,
+          "star90d": 41,
+          "star365d": 41,
+          "signal": 57,
+          "acceleration": 1.2857,
+          "categories": [
+            "MCP",
+            "LLM"
+          ]
+        },
+        {
+          "fullName": "deusyu/translate-book",
+          "stars": 2623,
+          "star24h": 0,
+          "star7d": 26,
+          "star30d": 158,
+          "star90d": 656,
+          "star365d": 2623,
+          "signal": 57,
+          "acceleration": 0.7045,
+          "categories": [
+            "Coding",
+            "LLM",
+            "Agent"
+          ]
+        },
+        {
+          "fullName": "tiann/hapi",
+          "stars": 5687,
+          "star24h": 11,
+          "star7d": 42,
+          "star30d": 247,
+          "star90d": 615,
+          "star365d": 5489,
+          "signal": 57,
+          "acceleration": 0.7231,
+          "categories": [
+            "Coding"
+          ]
+        },
+        {
+          "fullName": "rocketride-org/rocketride-server",
+          "stars": 19804,
+          "star24h": 0,
+          "star7d": 16,
+          "star30d": 72,
+          "star90d": 8010,
+          "star365d": 19804,
+          "signal": 57,
+          "acceleration": 0.9545,
+          "categories": [
+            "RAG",
+            "Agent",
+            "MCP",
+            "LLM"
+          ]
+        },
+        {
+          "fullName": "siddsachar/row-bot",
+          "stars": 1700,
+          "star24h": 0,
+          "star7d": 3,
+          "star30d": 14,
+          "star90d": 209,
+          "star365d": 1700,
+          "signal": 56,
+          "acceleration": 1.6,
+          "categories": [
+            "Coding",
+            "Local AI",
+            "Agent",
+            "LLM"
+          ]
+        },
+        {
+          "fullName": "CursorTouch/Windows-MCP",
+          "stars": 13184,
+          "star24h": 25,
+          "star7d": 176,
+          "star30d": 1130,
+          "star90d": 6006,
+          "star365d": 9583,
+          "signal": 56,
+          "acceleration": 0.6534,
+          "categories": [
+            "MCP",
+            "Computer Use"
+          ]
+        },
+        {
+          "fullName": "cyq114514/Re-BiliTerminal",
+          "stars": 38,
+          "star24h": 0,
+          "star7d": 3,
+          "star30d": 12,
+          "star90d": 35,
+          "star365d": 38,
+          "signal": 56,
+          "acceleration": 1,
+          "categories": [
+            "Coding"
+          ]
+        },
+        {
+          "fullName": "seira-bot/seira",
+          "stars": 124,
+          "star24h": 1,
+          "star7d": 5,
+          "star30d": 90,
+          "star90d": 124,
+          "star365d": 124,
+          "signal": 55,
+          "acceleration": 0.5882,
+          "categories": [
+            "Local AI",
+            "Agent",
+            "MCP",
+            "Coding",
+            "LLM"
           ]
         }
       ]
